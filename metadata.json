@@ -1,0 +1,6 @@
+{
+  "name": "NILEST Proposal Portal",
+  "description": "Online Project Proposal Submission and Approval System for the Nigerian Institute of Leather and Science Technology (NILEST), Zaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
